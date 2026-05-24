@@ -36,7 +36,7 @@ This project also includes an interactive Streamlit dashboard for data visualiza
 ```bash
 ├── Gem_stone_color_prediction.ipynb
 ├── Gem_stone_dashboard.py
-├── Gems_dataset.csv
+├── Gemstone_dataset.csv
 ├── gem_color_model.pkl
 ├── color_label_encoder.pkl
 ├── requirements.txt
